@@ -142,7 +142,7 @@ const BuildResume = () => {
                
                 </div>
            </div>
-           <div  className=' h-[95%] w-[70vw] bg-red-50 flex justify-center items-center'>
+           <div  className=' h-[95%] w-[70vw] bg-[#0E1B2B] flex justify-center items-center'>
                   <div  ref={pdfRef} className=' h-[95%] w-[60%] bg-[#FFFFFF] flex flex-col items-center cursor-pointer' >
                        <div className='h-[150px] w-[95%]  mt-7 border-t-[2px]  border-b-[2px] border-sky-400 flex flex-col justify-around '>
                              <h1 className='text-5xl text-center font-bold '>{Name}</h1>
