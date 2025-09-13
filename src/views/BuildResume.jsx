@@ -19,7 +19,7 @@ const BuildResume = () => {
   const[Name,SetName]=useState("Name")
   const[Email,SetEmail]=useState("ex. you@example.com")
   const[Phone,SetPhone]=useState("+91 1111 2222 3333")
-  const[Location,SetLocation]=useState("Pune,India")
+  const[Location,SetLocation]=useState("pune,India")
 
   const[Skills,SetSkills]=useState("ex. HTML, CSS ,JavaScript ,React")
 

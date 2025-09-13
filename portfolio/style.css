@@ -1,0 +1,800 @@
+
+*{ 
+    padding: 0;
+    margin: 0;
+}
+
+
+/*page 1 */
+
+
+
+#page1{
+    height: 100vh;
+    width: 100vw;
+    background-color:black;
+    position: relative;
+    display: flex;
+}
+#navbar{
+    height: 7%;
+    width: 100%;
+    display: flex;
+    background-color: black;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+     position:fixed;
+    color: rgb(226, 216, 216);
+    z-index: 1;
+    
+}
+#page1 #navbar #name{
+    font-size: 2rem;
+    color:transparent;
+    background: linear-gradient(to right, rgb(255, 0, 174), rgb(66, 134, 197), rgb(39, 207, 240));
+    background-clip: text;
+    -webkit-background-clip: text;
+    transition: 0.5s ease;
+    animation: text-glow 0.5s infinite alternate;
+}
+@keyframes text-glow {
+    100%{
+         background: linear-gradient(to right, rgb(39, 207, 240),rgb(66, 134, 197), rgb(255, 0, 174));
+        -webkit-background-clip: text;
+        color: transparent;
+    }
+    
+}
+#navlist{
+    font-size: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#navlist a{
+    margin-left: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    transition: 0.5s;
+}
+#navlist a:hover{
+    color:aqua;
+    text-shadow: 0px 0px 20px aqua;
+}
+#icons{
+    font-size: 1.2rem;
+}
+#icons a{
+    margin-left: 20px;
+    height: 80px;
+    padding: 8px;
+    background-color: rgb(65, 120, 120);
+    border-radius: 50%;
+     border: 2px solid black;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px aqua;
+    transition: 0.5s linear;
+
+}
+#icons a:hover{
+    color: aqua;
+    background-color:black ;
+    border: 2px solid white;
+}
+#left-page{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+#right-page{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+#box{
+    height: 400px;
+    width: 400px;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 0px 0px 25px aqua;
+    cursor: pointer;
+    
+    
+}
+#box img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    overflow: hidden;
+}
+#box img:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 40px aqua;
+}
+#info{
+    height: 150px;
+    width: 300px;
+    color: white;
+    
+    
+}
+#info p{
+    font-size: 20px;
+}
+#btn a{
+    padding:8px 35px;
+    background-color:rgb(65, 120, 120);
+    color: white;
+    text-align: center;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 1px solid black;
+    font-size: 25px;
+    box-shadow: 0px 0px 10px aqua;
+    text-decoration: none;
+    transition: 0.5s linear;
+}
+#btn a:hover{
+    background-color:black;
+    border:1px solid white ;
+    box-shadow: 0px 0px 10px white;
+    color: aqua;
+
+}
+
+
+
+/* about page */
+
+
+
+#about{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    position: relative;
+    display: flex;
+    
+}
+#left{
+    height: 70%;
+    width: 50%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#right{
+    height: 70%;
+    width: 50%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#image{
+    margin-top: 200px;
+    height: 400px;
+    width: 350px;
+    background-color:aqua ;
+    border-radius: 12px;
+    box-shadow: 0px 0px 30px aqua;
+}
+#image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+
+}
+#image img:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 40px aqua;
+
+}
+#about-info{
+    margin-top: 100px;
+    height: 200px;
+    width: 500px;
+    color: white;
+
+}
+#about-info p{
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+ .about-heading{
+     font-size: 35px;
+     color: transparent;
+     background: linear-gradient(to right, rgb(255, 0, 174), rgb(66, 134, 197), rgb(39, 207, 240));
+    -webkit-background-clip: text;
+    transition: 0.5s ease;
+    animation: about-heading 0.5s infinite alternate;
+}
+@keyframes about-heading {
+    100%{
+        color: transparent;
+        background: linear-gradient(to right, rgb(39, 207, 240),rgb(66, 134, 197), rgb(255, 0, 174));
+       -webkit-background-clip: text;
+    }
+    
+}
+#about-info #me{
+    margin-left: 10px;
+    font-size: 35px;
+     background: linear-gradient(to right, rgb(39, 207, 240),rgb(66, 134, 197), rgb(255, 0, 174));
+    color: transparent;
+    -webkit-background-clip: text;
+    transition: 0.5s ease;
+    animation:about 0.5s infinite alternate;
+}
+@keyframes about {
+    100%{
+        
+            color: transparent;
+             background: linear-gradient(to right, rgb(255, 0, 174), rgb(66, 134, 197), rgb(39, 207, 240));
+            -webkit-background-clip: text;
+        }
+
+    }
+    
+
+#btn1{
+    height: 40px;
+    width: 500px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 30px;
+    font-size: 25px;
+}
+#my-skills{
+    color: white;
+    padding: 8px 30px;
+    background-color: rgb(46, 131, 131);
+    border-radius: 12px;
+    box-shadow: 0px 0px 20px white;
+    border: 2px solid white;
+    transition: 0.5s  linear;
+}
+#my-skills:hover{
+    background-color: black;
+    border: 2px solid aqua;
+    color: white;
+    box-shadow: 0px 0px 20px aqua;
+}
+#resume{
+    color: white;
+    padding: 8px 30px;
+    background-color:rgb(46, 131, 131) ;
+    border-radius: 12px;
+    border: 2px solid white;
+    box-shadow: 0px 0px 20px white;
+    transition: 0.5s linear;
+}
+#resume:hover{
+    background-color: black;
+    border: 2px solid aqua;
+    color: white;
+    box-shadow: 0px 0px 20px aqua;
+
+}
+
+
+
+/*  skills page */
+
+
+.skills{
+
+    height: 100vh;
+    width: 100vw;
+    background-color: aqua;
+}
+
+.skills-main-heading{
+    height: 10%;
+    width: 100vw;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.skills-main-heading span{
+    font-size: 40px;
+    font-weight: 800;
+    padding: 0px 8px;
+
+}
+.other-skills{
+    height: 90%;
+    width: 100%;
+    background-color: yellow;
+    display: flex;
+}
+.technical-skills{
+    height: 100%;
+    width: 50%;
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+.technical-skills-heading span{
+    font-size: 30px;
+    font-weight: 600;
+    border-bottom: 5px solid white;
+    border-radius: 2px;
+}
+.technical-skills-bar{
+    height: 100%;
+    width: 400px;
+    background-color: yellow;
+}
+.html-bar{
+    display: flex;
+    flex-direction:column ;
+    gap: 5px;
+    background-color: green;
+}
+.html-icon{
+    font-size: 20px;
+}
+.html-name{
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.main-line{
+    height: 7px;
+    position: relative;
+    width:100%;
+    border-radius: 12px;
+    background-color: black;
+    animation: main-line 3s  cubic-bezier(0.19, 1, 0.22, 1)  forwards;
+    transform: scaleX(0);
+    transform-origin:left; 
+    
+}
+@keyframes main-line {
+    100%{
+            transform: scaleX(1);
+    }
+    
+}
+.skills-line{
+    position: absolute;
+    height: 100%;
+    width: 90%;
+    background-color: aqua;
+    border-radius: 12px;
+    transform: scaleX(0);
+    animation: skills-line  5s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+    transform-origin: left;
+}
+@keyframes skills-line {
+    100%{
+        transform: scaleX(1);
+    }
+    
+}
+.skills-line ::after{
+    position: absolute;
+    padding: 5px 8px;
+    background-color: red;
+    color: white;
+    top: -28px;
+    right: -20px;
+    animation: showtext 1s 1.5s linear forwards;
+    opacity: 1;
+}
+.skills-line ::after{
+    content: "90%";
+}
+.skills-line ::before{
+    content: "";
+    position: absolute;
+    height: 0;
+    width: 0;
+    border: 2px solid transparent;
+    border-bottom-width: 0px;
+    border-right-width:0px ;
+    border-top-color:black ;
+    top: -10px;
+    right: 0px;
+    animation: showtext 0.5s 1.5s linear forwards;
+    opacity: 0;
+}
+@keyframes showtext {
+    100%{
+        opacity: 1;
+    }
+    
+}
+.professional-skills{
+    height: 100%;
+    width: 50%;
+    background-color: blueviolet;
+}
+
+
+/*  education page  */
+
+
+#education{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+#heading{
+    height: 130px;
+    width: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    font-weight: bold;
+
+    
+}
+#heading h5{
+    border-radius: 12px;
+    color: transparent;
+    background: linear-gradient(to right, rgb(255, 0, 174), rgb(66, 134, 197), rgb(39, 207, 240));
+    -webkit-background-clip: text;
+    transition: 0.5s ease;
+    animation: glow 0.5s infinite alternate;
+}
+@keyframes glow {
+    100%{
+        color: transparent;
+         background: linear-gradient(to right, rgb(39, 207, 240),rgb(66, 134, 197), rgb(255, 0, 174));
+        -webkit-background-clip: text;
+    }
+    
+}
+#first-year{
+    height: 100px;
+    width: 1000px;
+    background-color:white;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 12px;
+    box-shadow: 0px 0px 20px aqua;
+
+}
+
+#first-year h2{
+    font-size: 30px;
+    font-weight:bold;
+    margin-left: 20px;
+}
+#first-year h5{
+    margin-top: 7px;
+    font-size: 20px;
+    font-weight: 500;
+    margin-left: 20px;
+}
+#hsc{
+    height: 100px;
+    width: 1000px;
+    background-color: white;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 12px;
+     box-shadow: 0px 0px 20px aqua;
+}
+#hsc h2{
+    font-size: 30px;
+    font-weight:bold;
+    margin-left: 20px;
+}
+#hsc h5{
+    margin-top: 7px;
+    font-size: 20px;
+    font-weight: 500;
+    margin-left: 20px;
+}
+#ssc{
+    height: 100px;
+    width: 1000px;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 12px;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+     box-shadow: 0px 0px 20px aqua;
+}
+#ssc h2{
+    font-size: 30px;
+    font-weight:bold;
+    margin-left: 20px;
+}
+#ssc h5{
+    margin-top: 7px;
+    font-size: 20px;
+    font-weight: 500;
+    margin-left: 20px;
+} 
+
+
+/* project page */
+
+
+
+#project-page{
+    height: 100vh;
+    width: 100vw;
+    background-color:black;
+}
+.project-heading{
+    height: 15%;
+    width: 100%;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: aqua;
+}
+#project-box{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#project-btn{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 30px;
+    
+}
+#project-btn button{
+    padding: 8px 30px;
+    font-size: 20px;
+    border-radius: 12px;
+    border: 2px solid white;
+    color: white;
+    background-color: rgb(46, 131, 131);
+    margin-top: 10px;
+    box-shadow: 0px 0px 20px white;
+    transition: 0.4s linear;
+}
+#project-btn button:hover{
+    background-color: black;
+    border: 2px solid aqua;
+    color: white;
+    box-shadow: 0px 0px 20px aqua;
+}
+#project-1{
+    height: 350px;
+    width: 250px;
+    background-color:rgb(202, 195, 195);
+    margin:20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+}
+#project-2{
+    height: 350px;
+    width: 250px;
+    background-color:rgb(202, 195, 195);
+     margin:20px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     border-radius: 12px;
+}
+#project-3{
+    height: 350px;
+    width: 250px;
+    background-color:rgb(202, 195, 195);
+    margin:20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+}
+.project{
+    height: 90%;
+    width: 90%;
+    background-color: rgb(46, 131, 131);
+    border-radius: 12px;
+}
+
+
+/* experiance page */
+
+
+
+#achivement{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.heading{
+    font-size: 40px;
+    font-weight: 700;
+    color: aqua;
+    text-shadow: 0px 0px 30px aqua;
+}
+.main-container{
+    height: 60%;
+    width: 70%;
+    /*background-color: white;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    
+}
+.main-box{
+    height: 100%;
+    width: 90%;
+    background-color:whitesmoke;
+    box-shadow: 0px 0px 30px whitesmoke;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 6px;
+}
+.achivement-box{
+    height: 90%;
+    width: 30%;
+    background-color:rgb(46, 131, 131);
+    box-shadow: 0px 0px 20px rgb(46,131,131) ;
+    border-radius: 6px;
+}
+.btn2{
+    padding: 12px 19px;
+    background-color:rgb(46, 131, 131);
+    border: 1px solid black;
+    box-shadow: 0px 0px 20px rgb(46, 131, 131);
+    color:white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.3s linear;
+}
+.btn2:hover{
+    background-color: black;
+    border: 1px solid white;
+    box-shadow: 0px 0px 20px whitesmoke;
+    color: aqua;
+}
+
+
+
+/* contact page */
+
+
+
+#contact{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+}
+.contact-heading{
+    color: white;
+    font-size: 50px;
+    display: flex;
+    gap: 25px;
+}
+.contact-header{
+     color: transparent;
+     background: linear-gradient(to right, rgb(255, 0, 174), rgb(66, 134, 197), rgb(39, 207, 240));
+    -webkit-background-clip: text;
+    animation: contact-header 1s linear infinite;
+
+}
+@keyframes contact-header {
+
+    100%{
+              color: transparent;
+              background: linear-gradient(to right, rgb(39, 207, 240),rgb(66, 134, 197), rgb(255, 0, 174));
+              -webkit-background-clip: text;
+
+    }
+    
+}
+.me-header{
+              color: transparent;
+              background: linear-gradient(to right, rgb(39, 207, 240),rgb(66, 134, 197), rgb(255, 0, 174));
+              -webkit-background-clip: text;
+              animation: me-header 1s linear infinite ;
+
+    
+}
+@keyframes me-header {
+    100%{
+           color: transparent;
+           background: linear-gradient(to right, rgb(255, 0, 174), rgb(66, 134, 197), rgb(39, 207, 240));
+          -webkit-background-clip: text;
+
+    }
+    
+}
+#contact ul{
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    padding: 15px 25px;
+    box-shadow:  0 0 20px white;
+    border-radius: 12px;
+    position: relative;
+}
+#contact ul li a{
+    display: flex;
+    text-decoration: none;
+    color: white;
+    font-size: 35px;
+    transition: 0.3s ease;
+}
+#contact ul li a:hover{
+    transform: translateY(-5px);
+}
+#contact ul li a:hover i{
+           background: linear-gradient(to right, rgb(255, 0, 174), rgb(66, 134, 197), rgb(39, 207, 240));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+}
+#contact ul li a::before{
+    content: attr(data-hover);
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    opacity: 0;
+    transform: translateX(-50%) scale(0);
+     background: linear-gradient(to right, rgb(255, 0, 174), rgb(66, 134, 197), rgb(39, 207, 240));
+     padding: 8px 15px;
+     border-radius: 24px;
+     font-size: 15px;
+     color: white;
+     transition: 0.3s ease;
+
+}
+#contact ul li a:hover::before{
+    transform: translateX(-50%) scale(1);
+    opacity: 1;
+}
